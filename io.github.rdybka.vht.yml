@@ -1,6 +1,6 @@
 id: io.github.rdybka.vht
 runtime: org.gnome.Platform
-runtime-version: '49'
+runtime-version: '51'
 sdk: org.gnome.Sdk
 command: vht
 finish-args:
@@ -17,3 +17,4 @@ modules:
       - type: git
         url: https://github.com/rdybka/vht
         tag: v0.4.07
+        commit: 5d914d52605eba4ae40c6fa41b102e297f14f732
